@@ -1,0 +1,63 @@
+<!-- HTML Tag Remover | MIT License | (c) 2026 musfiraai | https://github.com/musman550/musfiraai-free-tools -->
+<div class="mf-wrap">
+<div class="mf-in">
+<label for="in">Your text</label>
+<textarea id="in" rows="8" spellcheck="false" autocomplete="off" placeholder="Type or paste here"></textarea>
+<label style="font-weight:400"><input type="checkbox" id="opt-breaks" checked> Keep line breaks for block tags</label>
+<label style="font-weight:400"><input type="checkbox" id="opt-decode" checked> Decode common entities</label>
+<label style="font-weight:400"><input type="checkbox" id="opt-tidy" checked> Tidy spaces and blank lines</label>
+<div class="mf-bar">
+<button type="button" id="run">Update result</button>
+<button type="button" id="sample" class="mf-ghost">Try an example</button>
+<button type="button" id="copy" class="mf-ghost">Copy result</button>
+<button type="button" id="clear" class="mf-ghost">Clear</button>
+</div>
+<p class="mf-status" id="status" role="status"></p>
+</div>
+<div class="mf-out" aria-live="polite">
+<span class="mf-label">Result</span>
+<pre class="mf-code" id="out" tabindex="0"></pre>
+</div>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return root.querySelector("#" + id); };
+  function convert(text, o) {
+    var s = text;
+    if (o.breaks) s = s.replace(/<br[ \t\n]*\/?>|<\/(?:p|div|li|h[1-6]|tr)>/gi, "\n");
+    s = s.replace(/<[^>]*>/g, "");
+    if (o.decode) {
+      var pairs = [["&lt;", "<"], ["&gt;", ">"], ["&quot;", '"'], ["&#39;", "'"], ["&nbsp;", " "], ["&amp;", "&"]];
+      pairs.forEach(function (p) { s = s.split(p[0]).join(p[1]); });
+    }
+    if (o.tidy) {
+      s = s.replace(/[ \t]+/g, " ");
+      s = s.split("\n").map(function (x) { return x.replace(/^ +| +$/g, ""); }).join("\n");
+      s = s.replace(/\n{3,}/g, "\n\n");
+      s = s.replace(/^[ \n]+|[ \n]+$/g, "");
+    }
+    return s;
+  }
+  function options() { return { breaks: $("opt-breaks").checked, decode: $("opt-decode").checked, tidy: $("opt-tidy").checked }; }
+  function update() {
+    var r;
+    try { r = convert($("in").value, options()); } catch (e) { r = "Something went wrong. Please check your input."; }
+    $("out").textContent = String(r);
+    $("status").textContent = $("in").value ? "" : "Type or paste text above.";
+  }
+  $("in").addEventListener("input", update);
+    $("opt-breaks").addEventListener("change", update);
+  $("opt-decode").addEventListener("change", update);
+  $("opt-tidy").addEventListener("change", update);
+  $("run").addEventListener("click", update);
+  $("sample").addEventListener("click", function () { $("in").value = "Hello World, caf\u00e9 123!"; update(); $("status").textContent = "Example loaded."; });
+  $("clear").addEventListener("click", function () { $("in").value = ""; update(); $("in").focus(); });
+  $("copy").addEventListener("click", function () {
+    var t = $("out").textContent, st = $("status");
+    var ok = function () { st.textContent = "Result copied."; };
+    var no = function () { st.textContent = "Copy is blocked in this browser. Select the result and copy it."; };
+    try { navigator.clipboard.writeText(t).then(ok, no); } catch (e) { no(); }
+  });
+  update();
+})();
+</script>
