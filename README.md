@@ -6,7 +6,7 @@ Live site: https://musman550.github.io/musfiraai-free-tools/tools/
 
 New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/feed.xml
 
-## Tools (20)
+## Tools (21)
 
 | Tool | What it does | Source |
 |---|---|---|
@@ -16,6 +16,7 @@ New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/fee
 | [HTML Tag Remover](https://musman550.github.io/musfiraai-free-tools/tools/html-tag-remover/) | Strip HTML tags from pasted markup and get clean plain text, with options for line breaks, entities and spacing. | [Own repo](https://github.com/musman550/html-tag-remover) |
 | [JSON Formatter](https://musman550.github.io/musfiraai-free-tools/tools/json-formatter/) | Format, minify and validate JSON in your browser, with exact large numbers, sorted keys and the line and column of the first error. | [Own repo](https://github.com/musman550/json-formatter) |
 | [Loan EMI Calculator](https://musman550.github.io/musfiraai-free-tools/tools/loan-emi-calculator/) | Work out your monthly loan payment, total interest and year-by-year balance, and see how an extra monthly payment shortens the loan. | [Own repo](https://github.com/musman550/loan-emi-calculator) |
+| [Number Base Converter](https://musman550.github.io/musfiraai-free-tools/tools/number-base-converter/) | Convert numbers between binary, octal, decimal and hexadecimal, including very large numbers, in your browser. | [Own repo](https://github.com/musman550/number-base-converter) |
 | [Number Extractor](https://musman550.github.io/musfiraai-free-tools/tools/number-extractor/) | Find every number in your text and list them one per line, with options to remove repeats and sort from low to high. | [Own repo](https://github.com/musman550/number-extractor) |
 | [Password Generator](https://musman550.github.io/musfiraai-free-tools/tools/password-generator/) | Create strong random passwords in your browser, with adjustable length, character sets and an honest strength estimate. | [Own repo](https://github.com/musman550/password-generator) |
 | [Remove Accents](https://musman550.github.io/musfiraai-free-tools/tools/remove-accents/) | Remove accents and diacritics from text, turning café into cafe, with an option for letters like ß and ø. | [Own repo](https://github.com/musman550/remove-accents) |

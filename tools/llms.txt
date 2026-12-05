@@ -1,5 +1,6 @@
 # Musfira AI free tools free tools
 
+- [Number Base Converter](https://musman550.github.io/musfiraai-free-tools/tools/number-base-converter/): Convert numbers between binary, octal, decimal and hexadecimal, including very large numbers, in your browser.
 - [HTML Tag Remover](https://musman550.github.io/musfiraai-free-tools/tools/html-tag-remover/): Strip HTML tags from pasted markup and get clean plain text, with options for line breaks, entities and spacing.
 - [Number Extractor](https://musman550.github.io/musfiraai-free-tools/tools/number-extractor/): Find every number in your text and list them one per line, with options to remove repeats and sort from low to high.
 - [Remove Accents](https://musman550.github.io/musfiraai-free-tools/tools/remove-accents/): Remove accents and diacritics from text, turning café into cafe, with an option for letters like ß and ø.
