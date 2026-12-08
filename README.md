@@ -6,7 +6,7 @@ Live site: https://musman550.github.io/musfiraai-free-tools/tools/
 
 New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/feed.xml
 
-## Tools (21)
+## Tools (22)
 
 | Tool | What it does | Source |
 |---|---|---|
@@ -26,6 +26,7 @@ New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/fee
 | [Reverse Text](https://musman550.github.io/musfiraai-free-tools/tools/reverse-text/) | Reverse text by characters, by words or by lines in your browser, with correct handling of accents and symbols. | [Own repo](https://github.com/musman550/reverse-text) |
 | [Slug Generator](https://musman550.github.io/musfiraai-free-tools/tools/slug-generator/) | Turn any title into a clean, lowercase URL slug with accents removed and your choice of hyphens or underscores. | [Own repo](https://github.com/musman550/slug-generator) |
 | [Sort Lines](https://musman550.github.io/musfiraai-free-tools/tools/sort-lines/) | Sort a list of lines from A to Z or Z to A, ignore case, trim spaces, skip empty lines and remove repeats, all in your browser. | [Own repo](https://github.com/musman550/sort-lines) |
+| [Sort Numbers](https://musman550.github.io/musfiraai-free-tools/tools/sort-numbers/) | Sort a list of numbers from low to high or high to low, separated by commas, spaces or new lines, with duplicate removal. | [Own repo](https://github.com/musman550/sort-numbers) |
 | [Text Case Converter](https://musman550.github.io/musfiraai-free-tools/tools/text-case-converter/) | Change text to upper, lower, title or sentence case, or to camelCase, snake_case, kebab-case and more, in your browser. | [Own repo](https://github.com/musman550/text-case-converter) |
 | [Text to Binary](https://musman550.github.io/musfiraai-free-tools/tools/text-to-binary/) | Convert text to binary code and binary back to text, with full Unicode support, in your browser. | [Own repo](https://github.com/musman550/text-to-binary) |
 | [URL Encoder and Decoder](https://musman550.github.io/musfiraai-free-tools/tools/url-encoder-and-decoder/) | Percent-encode or decode text and web addresses in your browser, for a single value or a whole address. | [Own repo](https://github.com/musman550/url-encoder-and-decoder) |

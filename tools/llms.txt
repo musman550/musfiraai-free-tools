@@ -1,5 +1,6 @@
 # Musfira AI free tools free tools
 
+- [Sort Numbers](https://musman550.github.io/musfiraai-free-tools/tools/sort-numbers/): Sort a list of numbers from low to high or high to low, separated by commas, spaces or new lines, with duplicate removal.
 - [Number Base Converter](https://musman550.github.io/musfiraai-free-tools/tools/number-base-converter/): Convert numbers between binary, octal, decimal and hexadecimal, including very large numbers, in your browser.
 - [HTML Tag Remover](https://musman550.github.io/musfiraai-free-tools/tools/html-tag-remover/): Strip HTML tags from pasted markup and get clean plain text, with options for line breaks, entities and spacing.
 - [Number Extractor](https://musman550.github.io/musfiraai-free-tools/tools/number-extractor/): Find every number in your text and list them one per line, with options to remove repeats and sort from low to high.

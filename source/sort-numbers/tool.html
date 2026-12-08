@@ -1,0 +1,109 @@
+<!-- Sort Numbers | MIT License | (c) 2026 musfiraai | https://github.com/musman550/musfiraai-free-tools -->
+<div class="mf-wrap">
+<div class="mf-in">
+<label for="in">Your text</label>
+<textarea id="in" rows="8" spellcheck="false" autocomplete="off" placeholder="Type or paste here"></textarea>
+<label for="opt-order">Order</label><select id="opt-order"><option value="ascending" selected>Ascending</option><option value="descending">Descending</option></select>
+<label style="font-weight:400"><input type="checkbox" id="opt-unique"> Remove duplicates</label>
+<label for="opt-join">Result as</label><select id="opt-join"><option value="new line" selected>New line</option><option value="comma">Comma</option></select>
+<div class="mf-bar">
+<button type="button" id="run">Update result</button>
+<button type="button" id="sample" class="mf-ghost">Try an example</button>
+<button type="button" id="copy" class="mf-ghost">Copy result</button>
+<button type="button" id="dl" class="mf-ghost">Download result</button>
+<button type="button" id="use" class="mf-ghost">Use result as input</button>
+<button type="button" id="load" class="mf-ghost">Open a text file</button>
+<button type="button" id="clear" class="mf-ghost">Clear</button>
+</div>
+<a id="dllink" hidden download>download</a>
+<input type="file" id="file" accept=".txt,.csv,.tsv,.json,.md,.html,.xml,.log,text/*" hidden aria-label="Choose a text file">
+<p class="mf-status" id="status" role="status"></p>
+</div>
+<div class="mf-out" aria-live="polite">
+<span class="mf-label">Result</span>
+<pre class="mf-code" id="out" tabindex="0"></pre>
+<p class="mf-meta" id="meta"></p>
+</div>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return root.querySelector("#" + id); };
+  function convert(text, o) {
+    var toks = text.split(/[ \t\r\n,;]+/).filter(Boolean), i;
+    for (i = 0; i < toks.length; i++) if (!/^-?[0-9]+(?:\.[0-9]+)?$/.test(toks[i])) return "Invalid number: " + toks[i];
+    if (o.unique) {
+      var seen = new Set(), out = [];
+      toks.forEach(function (t) { var v = parseFloat(t); if (!seen.has(v)) { seen.add(v); out.push(t); } });
+      toks = out;
+    }
+    toks = toks.slice().sort(function (a, b) { return o.order === "descending" ? parseFloat(b) - parseFloat(a) : parseFloat(a) - parseFloat(b); });
+    return toks.join(o.join === "comma" ? "," : "\n");
+  }
+  function options() { return { order: $("opt-order").value, unique: $("opt-unique").checked, join: $("opt-join").value }; }
+  function update() {
+    var r;
+    try { r = convert($("in").value, options()); } catch (e) { r = "Something went wrong. Please check your input."; }
+    $("out").textContent = String(r);
+    $("status").textContent = $("in").value ? "" : "Type or paste text above.";
+    $("meta").textContent = "Input: " + count($("in").value) + "  |  Result: " + count($("out").textContent);
+    save();
+  }
+  function count(t) { return t.length + " characters, " + (t === "" ? 0 : t.split("\n").length) + " lines"; }
+  var KEY = "mf-settings-" + "sort-numbers";
+  function save() {
+    try {
+      var st = {}, els = root.querySelectorAll("select, input[type=checkbox], input[type=number]");
+      for (var i = 0; i < els.length; i++) st[els[i].id] = els[i].type === "checkbox" ? els[i].checked : els[i].value;
+      window.localStorage.setItem(KEY, JSON.stringify(st));
+    } catch (e) {}
+  }
+  function restore() {
+    try {
+      var st = JSON.parse(window.localStorage.getItem(KEY) || "null");
+      if (!st) return;
+      Object.keys(st).forEach(function (id) {
+        var el = root.querySelector("#" + id);
+        if (!el || el.id === "file") return;
+        if (el.type === "checkbox") el.checked = !!st[id]; else if (typeof st[id] === "string" || typeof st[id] === "number") el.value = st[id];
+      });
+    } catch (e) {}
+  }
+  $("in").addEventListener("input", update);
+    $("opt-order").addEventListener("change", update);
+  $("opt-unique").addEventListener("change", update);
+  $("opt-join").addEventListener("change", update);
+  $("run").addEventListener("click", update);
+  $("sample").addEventListener("click", function () { $("in").value = "Hello World, caf\u00e9 123!"; update(); $("status").textContent = "Example loaded."; });
+  $("clear").addEventListener("click", function () { $("in").value = ""; update(); $("in").focus(); });
+  $("copy").addEventListener("click", function () {
+    var t = $("out").textContent, st = $("status");
+    var ok = function () { st.textContent = "Result copied."; };
+    var no = function () { st.textContent = "Copy is blocked in this browser. Select the result and copy it."; };
+    try { navigator.clipboard.writeText(t).then(ok, no); } catch (e) { no(); }
+  });
+  $("use").addEventListener("click", function () { $("in").value = $("out").textContent; update(); $("status").textContent = "The result is now the input."; $("in").focus(); });
+  $("dl").addEventListener("click", function () {
+    var t = $("out").textContent;
+    if (!t) { $("status").textContent = "Nothing to download yet."; return; }
+    try {
+      var u = URL.createObjectURL(new Blob([t], { type: "text/plain;charset=utf-8" })), a = $("dllink");
+      a.href = u; a.download = "sort-numbers" + "-result.txt"; a.click();
+      setTimeout(function () { URL.revokeObjectURL(u); }, 1000);
+      $("status").textContent = "Result downloaded.";
+    } catch (e) { $("status").textContent = "Download is blocked in this browser. Use Copy result instead."; }
+  });
+  $("load").addEventListener("click", function () { $("file").click(); });
+  $("file").addEventListener("change", function () {
+    var f = $("file").files && $("file").files[0];
+    if (!f) return;
+    if (f.size > 2000000) { $("status").textContent = "That file is larger than 2 MB. Please choose a smaller one."; return; }
+    var rd = new FileReader();
+    rd.onload = function () { $("in").value = String(rd.result).replace(/\r\n?/g, "\n"); update(); $("status").textContent = "File loaded (it stays in your browser)."; };
+    rd.onerror = function () { $("status").textContent = "The file could not be read."; };
+    rd.readAsText(f); $("file").value = "";
+  });
+  $("in").addEventListener("keydown", function (e) { if ((e.ctrlKey || e.metaKey) && e.key === "Enter") { $("copy").click(); e.preventDefault(); } });
+  restore();
+  update();
+})();
+</script>
