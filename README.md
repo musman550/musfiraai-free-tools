@@ -6,12 +6,13 @@ Live site: https://musman550.github.io/musfiraai-free-tools/tools/
 
 New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/feed.xml
 
-## Tools (22)
+## Tools (23)
 
 | Tool | What it does | Source |
 |---|---|---|
 | [Add Line Numbers](https://musman550.github.io/musfiraai-free-tools/tools/add-line-numbers/) | Add a number in front of every line of your text, with a start number, zero padding and a choice of separator. | [Own repo](https://github.com/musman550/add-line-numbers) |
 | [Base64 Encoder and Decoder](https://musman550.github.io/musfiraai-free-tools/tools/base64-encoder-and-decoder/) | Encode text to Base64 or decode Base64 back to text in your browser, with URL-safe output and full Unicode support. | [Own repo](https://github.com/musman550/base64-encoder-and-decoder) |
+| [Caesar Cipher](https://musman550.github.io/musfiraai-free-tools/tools/caesar-cipher/) | Encrypt or decrypt text with the Caesar cipher by choosing a shift from 1 to 25, in your browser. | [Own repo](https://github.com/musman550/caesar-cipher) |
 | [Hex Encoder and Decoder](https://musman550.github.io/musfiraai-free-tools/tools/hex-encoder-and-decoder/) | Convert text to hexadecimal bytes or decode hex back to text in your browser, with spacing and upper or lower case choices. | [Own repo](https://github.com/musman550/hex-encoder-and-decoder) |
 | [HTML Tag Remover](https://musman550.github.io/musfiraai-free-tools/tools/html-tag-remover/) | Strip HTML tags from pasted markup and get clean plain text, with options for line breaks, entities and spacing. | [Own repo](https://github.com/musman550/html-tag-remover) |
 | [JSON Formatter](https://musman550.github.io/musfiraai-free-tools/tools/json-formatter/) | Format, minify and validate JSON in your browser, with exact large numbers, sorted keys and the line and column of the first error. | [Own repo](https://github.com/musman550/json-formatter) |
