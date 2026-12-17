@@ -6,7 +6,7 @@ Live site: https://musman550.github.io/musfiraai-free-tools/tools/
 
 New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/feed.xml
 
-## Tools (24)
+## Tools (25)
 
 | Tool | What it does | Source |
 |---|---|---|
@@ -14,6 +14,7 @@ New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/fee
 | [Base64 Encoder and Decoder](https://musman550.github.io/musfiraai-free-tools/tools/base64-encoder-and-decoder/) | Encode text to Base64 or decode Base64 back to text in your browser, with URL-safe output and full Unicode support. | [Own repo](https://github.com/musman550/base64-encoder-and-decoder) |
 | [Caesar Cipher](https://musman550.github.io/musfiraai-free-tools/tools/caesar-cipher/) | Encrypt or decrypt text with the Caesar cipher by choosing a shift from 1 to 25, in your browser. | [Own repo](https://github.com/musman550/caesar-cipher) |
 | [Hex Encoder and Decoder](https://musman550.github.io/musfiraai-free-tools/tools/hex-encoder-and-decoder/) | Convert text to hexadecimal bytes or decode hex back to text in your browser, with spacing and upper or lower case choices. | [Own repo](https://github.com/musman550/hex-encoder-and-decoder) |
+| [HTML Entity Encoder Decoder](https://musman550.github.io/musfiraai-free-tools/tools/html-entity-encoder-decoder/) | Encode special characters as HTML entities or decode entities back to text, including numeric entities, in your browser. | [Own repo](https://github.com/musman550/html-entity-encoder-decoder) |
 | [HTML Tag Remover](https://musman550.github.io/musfiraai-free-tools/tools/html-tag-remover/) | Strip HTML tags from pasted markup and get clean plain text, with options for line breaks, entities and spacing. | [Own repo](https://github.com/musman550/html-tag-remover) |
 | [JSON Formatter](https://musman550.github.io/musfiraai-free-tools/tools/json-formatter/) | Format, minify and validate JSON in your browser, with exact large numbers, sorted keys and the line and column of the first error. | [Own repo](https://github.com/musman550/json-formatter) |
 | [Loan EMI Calculator](https://musman550.github.io/musfiraai-free-tools/tools/loan-emi-calculator/) | Work out your monthly loan payment, total interest and year-by-year balance, and see how an extra monthly payment shortens the loan. | [Own repo](https://github.com/musman550/loan-emi-calculator) |
