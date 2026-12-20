@@ -6,7 +6,7 @@ Live site: https://musman550.github.io/musfiraai-free-tools/tools/
 
 New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/feed.xml
 
-## Tools (25)
+## Tools (26)
 
 | Tool | What it does | Source |
 |---|---|---|
@@ -31,6 +31,7 @@ New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/fee
 | [Sort Lines](https://musman550.github.io/musfiraai-free-tools/tools/sort-lines/) | Sort a list of lines from A to Z or Z to A, ignore case, trim spaces, skip empty lines and remove repeats, all in your browser. | [Own repo](https://github.com/musman550/sort-lines) |
 | [Sort Numbers](https://musman550.github.io/musfiraai-free-tools/tools/sort-numbers/) | Sort a list of numbers from low to high or high to low, separated by commas, spaces or new lines, with duplicate removal. | [Own repo](https://github.com/musman550/sort-numbers) |
 | [Text Case Converter](https://musman550.github.io/musfiraai-free-tools/tools/text-case-converter/) | Change text to upper, lower, title or sentence case, or to camelCase, snake_case, kebab-case and more, in your browser. | [Own repo](https://github.com/musman550/text-case-converter) |
+| [Text Repeater](https://musman550.github.io/musfiraai-free-tools/tools/text-repeater/) | Repeat a word, line or phrase as many times as you need, joined by nothing, a space, a comma or a new line. | [Own repo](https://github.com/musman550/text-repeater) |
 | [Text to Binary](https://musman550.github.io/musfiraai-free-tools/tools/text-to-binary/) | Convert text to binary code and binary back to text, with full Unicode support, in your browser. | [Own repo](https://github.com/musman550/text-to-binary) |
 | [URL Encoder and Decoder](https://musman550.github.io/musfiraai-free-tools/tools/url-encoder-and-decoder/) | Percent-encode or decode text and web addresses in your browser, for a single value or a whole address. | [Own repo](https://github.com/musman550/url-encoder-and-decoder) |
 | [Word Counter](https://musman550.github.io/musfiraai-free-tools/tools/word-counter/) | Count words, characters, sentences and reading time as you type, with live limits for posts, messages and search snippets. | [Own repo](https://github.com/musman550/word-counter) |
@@ -45,15 +46,3 @@ New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/fee
 
 ## License
 MIT. See `LICENSE`. Every tool is original work; no third-party code is included.
-
-<!-- BRANDING:START -->
-
----
-
-🌐 Website: [musfiraai.com](https://musfiraai.com/)
-
-* ▶️ YouTube: [Automate With Musfira AI](https://www.youtube.com/@automatewithmusfiraai)
-* 💼 LinkedIn: [Musfira AI](https://www.linkedin.com/in/musfira-ai-b3218b39b)
-* 📸 Instagram: [@musma_n55](https://instagram.com/musma_n55)
-
-<!-- BRANDING:END -->
