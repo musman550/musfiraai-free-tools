@@ -6,7 +6,7 @@ Live site: https://musman550.github.io/musfiraai-free-tools/tools/
 
 New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/feed.xml
 
-## Tools (26)
+## Tools (27)
 
 | Tool | What it does | Source |
 |---|---|---|
@@ -22,6 +22,7 @@ New tools feed (RSS): https://musman550.github.io/musfiraai-free-tools/tools/fee
 | [Number Extractor](https://musman550.github.io/musfiraai-free-tools/tools/number-extractor/) | Find every number in your text and list them one per line, with options to remove repeats and sort from low to high. | [Own repo](https://github.com/musman550/number-extractor) |
 | [Number Statistics](https://musman550.github.io/musfiraai-free-tools/tools/number-statistics/) | Paste whole numbers to get the count, sum, average, median, smallest, largest and range in one result. | [Own repo](https://github.com/musman550/number-statistics) |
 | [Password Generator](https://musman550.github.io/musfiraai-free-tools/tools/password-generator/) | Create strong random passwords in your browser, with adjustable length, character sets and an honest strength estimate. | [Own repo](https://github.com/musman550/password-generator) |
+| [Reading Time Calculator](https://musman550.github.io/musfiraai-free-tools/tools/reading-time-calculator/) | Paste your text to see its word count and how long it takes to read or to speak aloud, at a slow, average or fast pace. | [Own repo](https://github.com/musman550/reading-time-calculator) |
 | [Remove Accents](https://musman550.github.io/musfiraai-free-tools/tools/remove-accents/) | Remove accents and diacritics from text, turning café into cafe, with an option for letters like ß and ø. | [Own repo](https://github.com/musman550/remove-accents) |
 | [Remove Duplicate Lines](https://musman550.github.io/musfiraai-free-tools/tools/remove-duplicate-lines/) | Remove repeated lines from a list while keeping the first copy and the original order, with options for case, spaces and empty lines. | [Own repo](https://github.com/musman550/remove-duplicate-lines) |
 | [Remove Extra Spaces](https://musman550.github.io/musfiraai-free-tools/tools/remove-extra-spaces/) | Remove double spaces, trim the ends of lines, delete blank lines and turn tabs into spaces, in your browser. | [Own repo](https://github.com/musman550/remove-extra-spaces) |

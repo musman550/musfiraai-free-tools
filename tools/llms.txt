@@ -1,5 +1,6 @@
 # Musfira AI free tools free tools
 
+- [Reading Time Calculator](https://musman550.github.io/musfiraai-free-tools/tools/reading-time-calculator/): Paste your text to see its word count and how long it takes to read or to speak aloud, at a slow, average or fast pace.
 - [Text Repeater](https://musman550.github.io/musfiraai-free-tools/tools/text-repeater/): Repeat a word, line or phrase as many times as you need, joined by nothing, a space, a comma or a new line.
 - [HTML Entity Encoder Decoder](https://musman550.github.io/musfiraai-free-tools/tools/html-entity-encoder-decoder/): Encode special characters as HTML entities or decode entities back to text, including numeric entities, in your browser.
 - [Number Statistics](https://musman550.github.io/musfiraai-free-tools/tools/number-statistics/): Paste whole numbers to get the count, sum, average, median, smallest, largest and range in one result.
